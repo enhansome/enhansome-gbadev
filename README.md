@@ -64,7 +64,7 @@ Contribute adding resources or providing feedback through Pull Requests, Issues 
 
 ## Compilers
 
-* [TinyGo](https://github.com/tinygo-org/tinygo) ⭐ 17,952 | 🐛 544 | 🌐 Go | 📅 2026-11-28 - An alternative Go compiler for embedded systems, that supports GBA compilation
+* [TinyGo](https://github.com/tinygo-org/tinygo) ⭐ 17,954 | 🐛 555 | 🌐 Go | 📅 2026-11-29 - An alternative Go compiler for embedded systems, that supports GBA compilation
 * [gba-toolchain](https://github.com/felixjones/gba-toolchain) ⭐ 142 | 🐛 2 | 🌐 CMake | 📅 2026-11-13 - GNU Arm Embedded Toolchain based alternative to devkitARM.
 * [gvasm](https://github.com/velipso/gvasm) ⭐ 72 | 🐛 10 | 🌐 TypeScript | 📅 2024-12-07 - Stand-alone assembler and disassembler (WIP) designed specifically for GBA homebrew
 * [devkitARM](https://devkitpro.org) - C/C++ cross-compiler toolchain, which includes libgba, libtonc, maxmod, and various tools and example projects.
@@ -88,7 +88,7 @@ Contribute adding resources or providing feedback through Pull Requests, Issues 
 
 ## Libraries
 
-* [GBT Player](https://github.com/AntonioND/gbt-player) ⭐ 307 | 🐛 0 | 🌐 C | 📅 2026-10-28 - Music library that uses the DMG sound channels (close to 0% CPU usage).
+* [GBT Player](https://github.com/AntonioND/gbt-player) ⭐ 308 | 🐛 0 | 🌐 C | 📅 2026-10-28 - Music library that uses the DMG sound channels (close to 0% CPU usage).
 * [gba-link-connection](https://github.com/afska/gba-link-connection) ⭐ 302 | 🐛 0 | 🌐 C++ | 📅 2026-11-26: A set of C++ libraries to interact with the Serial Port (Link Cable, Wireless Adapter, GPIO, SPI)
 * [agbabi](https://github.com/felixjones/agbabi) ⭐ 83 | 🐛 3 | 🌐 C | 📅 2024-05-10 - Drop-in application binary interface library (context switching, division, irq, memcpy, sine).
 * [Krawall](https://github.com/sebknzl/krawall) ⭐ 69 | 🐛 2 | 🌐 C | 📅 2014-10-01 - Music and sound library (supports .xm, .s3m)
@@ -105,9 +105,9 @@ Contribute adding resources or providing feedback through Pull Requests, Issues 
 
 ## Emulators
 
-* [SkyEmu](https://github.com/skylersaleh/SkyEmu) ⭐ 1,325 | 🐛 255 | 🌐 C | 📅 2026-11-24 - GB/GBA/NDS Emulator with built in debuggers, REST API for scripting, and high accuracy.
+* [SkyEmu](https://github.com/skylersaleh/SkyEmu) ⭐ 1,324 | 🐛 257 | 🌐 C | 📅 2026-11-24 - GB/GBA/NDS Emulator with built in debuggers, REST API for scripting, and high accuracy.
 * [NanoBoyAdvance](https://github.com/nba-emu/NanoBoyAdvance) ⚠️ Archived - GBA emulator with high accuracy, especially in timing and CPU emulation. Does not have debugging features.
-* [MiSTer FPGA implementation](https://github.com/MiSTer-devel/GBA_MiSTer) ⭐ 173 | 🐛 24 | 🌐 VHDL | 📅 2026-07-22 - Needs [MiSTer](https://github.com/MiSTer-devel/Main_MiSTer/wiki) ⭐ 3,313 | 🐛 147 | 🌐 C++ | 📅 2026-11-27 setup to run.
+* [MiSTer FPGA implementation](https://github.com/MiSTer-devel/GBA_MiSTer) ⭐ 173 | 🐛 24 | 🌐 VHDL | 📅 2026-07-22 - Needs [MiSTer](https://github.com/MiSTer-devel/Main_MiSTer/wiki) ⭐ 3,313 | 🐛 146 | 🌐 C++ | 📅 2026-11-29 setup to run.
 * [mGBA](https://mgba.io) - Actively developed GBA emulator. Runs on a bunch of platforms. Text debugger through GDB stub.
 * [No$gba](https://problemkaputt.de/gba.htm) - Venerable GBA emulator. Windows only, but runs well under Wine. Not very actively maintained but still gets updates now and then. Sports graphical debugger.
 * [Mesen](https://mesen.ca/) - Multi-system emulator with high GBA accuracy. It provides great built-in GUI tools such as a debugger, a profiler and an event viewer.
@@ -116,7 +116,7 @@ Contribute adding resources or providing feedback through Pull Requests, Issues 
 
 ## Testing
 
-* [240p-test-mini](https://github.com/pinobatch/240p-test-mini) ⭐ 298 | 🐛 8 | 🌐 Assembly | 📅 2026-10-28 - video signal tests
+* [240p-test-mini](https://github.com/pinobatch/240p-test-mini) ⭐ 299 | 🐛 8 | 🌐 Assembly | 📅 2026-10-28 - video signal tests
 * [GBA Suite](https://github.com/jsmolka/gba-suite) ⭐ 136 | 🐛 0 | 🌐 Assembly | 📅 2025-04-19
 * [mGBA test suite](https://github.com/mgba-emu/suite) ⭐ 104 | 🐛 9 | 🌐 C | 📅 2026-07-09
 * [NBA hardware tests](https://github.com/nba-emu/hw-test) ⚠️ Archived
@@ -125,7 +125,7 @@ Contribute adding resources or providing feedback through Pull Requests, Issues 
 
 * [OpenLara](https://github.com/XProger/OpenLara) ⭐ 5,161 | 🐛 179 | 🌐 C | 📅 2026-07-26 - Classic Tomb Raider open-source engine
 * [Celeste Classic](https://github.com/JeffRuLz/Celeste-Classic-GBA) ⭐ 405 | 🐛 2 | 🌐 C | 📅 2025-04-09 - 2019 port of Pico8 version of Celeste.
-* [GBADoom](https://github.com/doomhack/GBADoom) ⭐ 308 | 🐛 14 | 🌐 C | 📅 2026-10-22 - 2019/2020 GBA port of prBoom version of Doom.
+* [GBADoom](https://github.com/doomhack/GBADoom) ⭐ 309 | 🐛 14 | 🌐 C | 📅 2026-10-22 - 2019/2020 GBA port of prBoom version of Doom.
 * [BlindJump](https://github.com/evanbowman/blind-jump-portable) ⭐ 235 | 🐛 4 | 🌐 C++ | 📅 2023-07-07 - Adventure game, developed in 2020. Implementation of link-cable multiplayer, fully digital audio.
 * [Goodboy Advance](https://github.com/exelotl/goodboy-advance) ⭐ 76 | 🐛 0 | 🌐 C | 📅 2023-01-01 - Made in 2018, and has a nice bit of information on how it's made.
 * [Tigermoth](https://github.com/pmprog/TigermothGBA) ⭐ 17 | 🐛 0 | 🌐 C | 📅 2021-06-19 - Bullet hell game, developed for the GBAJam 2021
@@ -166,4 +166,4 @@ Contribute adding resources or providing feedback through Pull Requests, Issues 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

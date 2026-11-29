@@ -17,11 +17,11 @@
                 "id": 136505169,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:09:57Z",
-                "open_issues": 544,
+                "last_commit": "2026-11-29T02:31:05Z",
+                "open_issues": 555,
                 "owner": "tinygo-org",
                 "repo": "tinygo",
-                "stars": 17952,
+                "stars": 17954,
                 "topics": [
                   "adafruit",
                   "arduino",
@@ -338,7 +338,7 @@
                 "open_issues": 0,
                 "owner": "AntonioND",
                 "repo": "gbt-player",
-                "stars": 307,
+                "stars": 308,
                 "topics": [
                   "assembly",
                   "assembly-language",
@@ -614,10 +614,10 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-24T21:19:59Z",
-                "open_issues": 255,
+                "open_issues": 257,
                 "owner": "skylersaleh",
                 "repo": "SkyEmu",
-                "stars": 1325,
+                "stars": 1324,
                 "topics": [
                   "emulation",
                   "emulator",
@@ -709,7 +709,7 @@
                 "open_issues": 8,
                 "owner": "pinobatch",
                 "repo": "240p-test-mini",
-                "stars": 298,
+                "stars": 299,
                 "topics": [
                   "gameboy",
                   "nes"
@@ -860,7 +860,7 @@
             "open_issues": 14,
             "owner": "doomhack",
             "repo": "GBADoom",
-            "stars": 308,
+            "stars": 309,
             "topics": []
           },
           "first_seen": "2026-08-28T11:14:15.640Z"
@@ -1081,7 +1081,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:33:51.051Z",
+    "last_updated": "2026-11-29T07:08:16.380Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Game Boy Advance development resources",
